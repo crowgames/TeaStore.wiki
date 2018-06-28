@@ -13,4 +13,5 @@ If so run the following commands:
 `kubectl create -f teastore-pods.yaml`
 
 Afterwards you should be able to find a running Teastore front-end under 
+
 `<adress of the webui service>:8080/tools.descartes.teastore.webui/`.
